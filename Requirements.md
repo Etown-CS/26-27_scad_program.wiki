@@ -59,7 +59,7 @@ Users can save an incomplete application and return to finish it later.
 ## 2. Application Data Storage
 
 ### 2.1 — Required
-The system stores submitted applications in a relational database.
+The system stores submitted applications in a database.
 
 ### 2.2 — Required
 The database stores all required information from an application without losing or altering the submitted data.
@@ -82,10 +82,7 @@ The system stores scheduling information associated with an application once it 
 ### 2.8 — Required
 Application information can be retrieved from the database by authorized administrative users.
 
-### 2.9 — Desired
-The system uses standardized department and course values to reduce inconsistent data entry.
-
-### 2.10 — Aspirational
+### 2.9 — Aspirational
 The system maintains a history of changes made to application information.
 
 ---
@@ -131,9 +128,6 @@ Administrators can identify applications with missing or invalid information bef
 
 ### 4.6 — Desired
 The system visually identifies applications that require administrator attention.
-
-### 4.7 — Desired
-Administrators can mark an application as reviewed.
 
 ### 4.8 — Aspirational
 The system records which administrator made a change and when the change occurred.
@@ -262,9 +256,6 @@ Administrators can correct automatically generated assignments that do not meet 
 ### 8.8 — Desired
 The system warns administrators before saving a change that creates a scheduling conflict.
 
-### 8.9 — Aspirational
-Administrators can undo recent schedule changes.
-
 ---
 
 ## 9. Schedule and Agenda Display
@@ -368,14 +359,8 @@ Administrative pages clearly distinguish applications, scheduling, conflicts, an
 ### 12.3 — Desired
 The interface uses consistent formatting, navigation, and terminology throughout the application.
 
-### 12.4 — Desired
+### 12.4 — Aspirational
 The website is responsive on common desktop and mobile screen sizes.
-
-### 12.5 — Desired
-The interface uses visual indicators to distinguish required information, conflicts, unresolved applications, and finalized assignments.
-
-### 12.6 — Aspirational
-The website follows accessibility practices such as keyboard navigation, appropriate labels, and sufficient contrast.
 
 ---
 
@@ -393,17 +378,12 @@ Scheduling assignments are stored in the database.
 ### 13.4 — Required
 The system does not create duplicate scheduling assignments when a schedule is regenerated.
 
-### 13.5 — Desired
-The system provides clear feedback while a schedule is being generated.
-
-### 13.6 — Aspirational
+### 13.5 — Aspirational
 The system supports multiple SCAD events without requiring the application to be rebuilt.
 
 ---
 
 # Proof of Concept Issues
-
-The following requirements are planned for implementation during the Proof of Concept milestone. Each item will be created as a GitHub Issue with the `enhancement` label and `Proof Of Concept` milestone.
 
 ## PoC Issue 1 — Create Public Application Form
 
